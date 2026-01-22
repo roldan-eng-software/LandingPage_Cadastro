@@ -21,6 +21,15 @@
     <meta property="twitter:description" content="Plataforma para prestadores de serviço serem encontrados pelos clientes locais. 30 dias grátis!">
     <meta property="twitter:image" content="">
     
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6TW78GCJ3B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6TW78GCJ3B');
+    </script>
+    
     <title>Meu Bairro - Cadastro Gratuito</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -231,6 +240,12 @@
         document.getElementById('cadastro-form').addEventListener('submit', async function(e) {
             e.preventDefault();
             
+            // Track form submission attempt
+            gtag('event', 'form_submit_attempt', {
+                'event_category': 'form',
+                'event_label': 'cadastro_meu_bairro'
+            });
+            
             const form = e.target;
             const submitButton = form.querySelector('button[type="submit"]');
             const originalText = submitButton.innerHTML;
@@ -249,6 +264,17 @@
                 });
                 
                 if (response.ok) {
+                    // Track successful form submission
+                    gtag('event', 'form_submit_success', {
+                        'event_category': 'form',
+                        'event_label': 'cadastro_meu_bairro'
+                    });
+                    
+                    // Track conversion
+                    gtag('event', 'conversion', {
+                        'send_to': 'G-6TW78GCJ3B'
+                    });
+                    
                     // Success message
                     form.innerHTML = `
                         <div style="text-align: center; padding: 2rem;">
@@ -265,6 +291,12 @@
                     throw new Error('Form submission failed');
                 }
             } catch (error) {
+                // Track form submission error
+                gtag('event', 'form_submit_error', {
+                    'event_category': 'form',
+                    'event_label': 'cadastro_meu_bairro'
+                });
+                
                 // Error message
                 submitButton.innerHTML = originalText;
                 submitButton.disabled = false;
@@ -276,6 +308,26 @@
                 
                 setTimeout(() => errorDiv.remove(), 5000);
             }
+        });
+
+        // Track CTA button clicks
+        document.querySelectorAll('.cta-button').forEach(button => {
+            if (button.getAttribute('href') === '#form') {
+                button.addEventListener('click', function() {
+                    gtag('event', 'cta_click', {
+                        'event_category': 'engagement',
+                        'event_label': 'cadastre_se_gratis'
+                    });
+                });
+            }
+        });
+
+        // Track service selection
+        document.getElementById('servico').addEventListener('change', function() {
+            gtag('event', 'service_select', {
+                'event_category': 'form',
+                'event_label': this.value
+            });
         });
     </script>
 </body>
