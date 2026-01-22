@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cadastre-se gratuitamente na plataforma Meu Bairro e encontre clientes locais para seus serviços. 30 dias grátis!">
+    <meta name="keywords" content="prestadores de serviço, clientes locais, cadastro grátis, meu bairro">
+    <meta name="author" content="Meu Bairro">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Meu Bairro - Cadastro Gratuito">
+    <meta property="og:description" content="Plataforma para prestadores de serviço serem encontrados pelos clientes locais. 30 dias grátis!">
+    <meta property="og:image" content="">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="Meu Bairro - Cadastro Gratuito">
+    <meta property="twitter:description" content="Plataforma para prestadores de serviço serem encontrados pelos clientes locais. 30 dias grátis!">
+    <meta property="twitter:image" content="">
+    
+    <title>Meu Bairro - Cadastro Gratuito</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        
+        .header { 
+            background: linear-gradient(135deg, #2196F3 0%, #21CBF3 100%); 
+            color: white; 
+            padding: 2rem 1rem; 
+            text-align: center; 
+        }
+        .header h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; }
+        .header p { font-size: clamp(1.1rem, 3vw, 1.5rem); margin-bottom: 2rem; }
+        .cta-button { 
+            background: #4CAF50; 
+            color: white; 
+            padding: 1rem 2rem; 
+            font-size: 1.2rem; 
+            border: none; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            text-decoration: none; 
+            display: inline-block; 
+            box-shadow: 0 4px 15px rgba(76,175,80,0.3);
+            transition: all 0.3s;
+        }
+        .cta-button:hover { background: #45a049; transform: translateY(-2px); }
+
+        .container { max-width: 800px; margin: 0 auto; padding: 0 1rem; }
+        
+        .benefits { padding: 4rem 0; background: white; }
+        .benefits h2 { text-align: center; font-size: 2rem; margin-bottom: 3rem; color: #2196F3; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+        .benefit-card { text-align: center; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: transform 0.3s; }
+        .benefit-card:hover { transform: translateY(-5px); }
+        .benefit-card i { font-size: 3rem; color: #4CAF50; margin-bottom: 1rem; }
+        .benefit-card h3 { color: #2196F3; margin-bottom: 1rem; }
+
+        .form-section { background: #F8F9FA; padding: 4rem 0; }
+        .form-container { background: white; padding: 3rem; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); max-width: 500px; margin: 0 auto; }
+        .form-container h2 { text-align: center; color: #2196F3; margin-bottom: 2rem; }
+        
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: #555; }
+        .form-group input, .form-group select, .form-group textarea { 
+            width: 100%; padding: 1rem; border: 2px solid #E0E0E0; border-radius: 10px; font-size: 1rem; 
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { 
+            outline: none; border-color: #2196F3; 
+        }
+        
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+
+        .free-badge { 
+            display: inline-block; background: #FF5722; color: white; padding: 0.5rem 1rem; 
+            border-radius: 25px; font-size: 0.9rem; font-weight: bold; margin-bottom: 1rem;
+        }
+
+        .footer { background: #333; color: white; text-align: center; padding: 2rem; }
+        .social-proof { text-align: center; padding: 2rem 0; background: #F8F9FA; }
+        .social-proof p { font-size: 1.1rem; color: #666; font-style: italic; }
+
+        @media (max-width: 768px) { 
+            .container { padding: 0 1.5rem; }
+            .form-container { padding: 2rem; margin: 0 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1>🔥 MEU BAIRRO</h1>
+            <p>Plataforma para prestadores de serviço serem encontrados pelos clientes locais</p>
+            <a href="#form" class="cta-button">Cadastre-se Grátis Agora</a>
+        </div>
+    </header>
+
+    <!-- BENEFÍCIOS -->
+    <section class="benefits">
+        <div class="container">
+            <h2>Por que participar AGORA?</h2>
+            <div class="grid">
+                <div class="benefit-card">
+                    <div>✅</div>
+                    <h3>30 Dias Grátis</h3>
+                    <p>Teste completo da plataforma sem pagar nada</p>
+                </div>
+                <div class="benefit-card">
+                    <div>👥</div>
+                    <h3>Clientes Locais</h3>
+                    <p>Moradores do bairro procurando seus serviços</p>
+                </div>
+                <div class="benefit-card">
+                    <div>📈</div>
+                    <h3>Cresça Seu Negócio</h3>
+                    <p>Primeiros a entrar terão mais destaque</p>
+                </div>
+                <div class="benefit-card">
+                    <div>💬</div>
+                    <h3>Sua Opinião Importa</h3>
+                    <p>Dê sugestões e ajude moldar a plataforma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="social-proof">
+        <div class="container">
+            <p>"Já tenho mais contatos de clientes do bairro essa semana!" <br><strong>- João, Eletricista</strong></p>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section class="form-section" id="form">
+        <div class="container">
+            <div class="form-container">
+                <h2>Faça seu cadastro em 2 minutos</h2>
+                <span class="free-badge">30 DIAS 100% GRATIS</span>
+                
+                <!-- Form updated for Formspree -->
+                <form action="https://formspree.io/f/mjgybdzb" method="POST" id="cadastro-form">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nome Completo *</label>
+                            <input type="text" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label>WhatsApp *</label>
+                            <input type="tel" name="whatsapp" placeholder="(11) 99999-9999" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Serviço Principal *</label>
+                        <select name="servico" id="servico" required>
+                            <option value="">Selecione seu serviço</option>
+                            <option value="eletricista">Eletricista</option>
+                            <option value="encanador">Encanador</option>
+                            <option value="pedreiro">Pedreiro</option>
+                            <option value="limpeza">Limpeza</option>
+                            <option value="pintor">Pintor</option>
+                            <option value="outros">Outro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group" id="outro-servico-group" style="display: none;">
+                        <label>Especifique seu serviço *</label>
+                        <input type="text" name="outro_servico" id="outro-servico" placeholder="Descreva seu serviço">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Bairro *</label>
+                            <input type="text" name="bairro" placeholder="Ex: Jardim Embaré" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Cidade *</label>
+                            <input type="text" name="cidade" value="São Carlos" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Email (opcional)</label>
+                        <input type="email" name="email" placeholder="seu@email.com">
+                    </div>
+                    
+                    <button type="submit" class="cta-button" style="width: 100%; margin-top: 1rem;">
+                        🚀 QUERO MEUS 30 DIAS GRÁTIS AGORA
+                    </button>
+                </form>
+                
+                <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: #666;">
+                    Sem compromisso. Cancele quando quiser.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Meu Bairro. Feito com ❤️ para prestadores locais.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.getElementById('servico').addEventListener('change', function() {
+            const outroServicoGroup = document.getElementById('outro-servico-group');
+            const outroServicoInput = document.getElementById('outro-servico');
+            
+            if (this.value === 'outros') {
+                outroServicoGroup.style.display = 'block';
+                outroServicoInput.required = true;
+            } else {
+                outroServicoGroup.style.display = 'none';
+                outroServicoInput.required = false;
+                outroServicoInput.value = '';
+            }
+        });
+
+        // Formspree form handling
+        document.getElementById('cadastro-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const form = e.target;
+            const submitButton = form.querySelector('button[type="submit"]');
+            const originalText = submitButton.innerHTML;
+            
+            // Show loading state
+            submitButton.innerHTML = '⏳ Enviando...';
+            submitButton.disabled = true;
+            
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    // Success message
+                    form.innerHTML = `
+                        <div style="text-align: center; padding: 2rem;">
+                            <div style="font-size: 4rem; margin-bottom: 1rem;">🎉</div>
+                            <h2 style="color: #4CAF50; margin-bottom: 1rem;">Cadastro Recebido!</h2>
+                            <p style="font-size: 1.1rem; margin-bottom: 1rem;">Obrigado pelo seu interesse!</p>
+                            <p style="color: #666;">Entraremos em contato em até 24h para ativar seus 30 dias grátis.</p>
+                            <button onclick="location.reload()" class="cta-button" style="margin-top: 2rem;">
+                                Fazer outro cadastro
+                            </button>
+                        </div>
+                    `;
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            } catch (error) {
+                // Error message
+                submitButton.innerHTML = originalText;
+                submitButton.disabled = false;
+                
+                const errorDiv = document.createElement('div');
+                errorDiv.style.cssText = 'background: #ffebee; color: #c62828; padding: 1rem; border-radius: 10px; margin-bottom: 1rem; text-align: center;';
+                errorDiv.innerHTML = '❌ Erro ao enviar. Tente novamente ou entre em contato pelo WhatsApp.';
+                form.insertBefore(errorDiv, form.firstChild);
+                
+                setTimeout(() => errorDiv.remove(), 5000);
+            }
+        });
+    </script>
+</body>
+</html>
